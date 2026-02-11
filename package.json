@@ -1,0 +1,13 @@
+{
+  "name": "mtkp-rework",
+  "version": "1.0.0",
+  "description": "backend for mtkp handles tasks",
+  "keywords": [],
+  "license": "ISC",
+  "author": "Sch1z01d",
+  "type": "commonjs",
+  "main": "scriptQ.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

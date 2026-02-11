@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track My Parcel</title>
+</head>
+<body>
+    <!-- Tracking interface for users to input their parcel g number and view status updates -->
+    <!-- There is the first phase where the user enters their email-->
+    <div class="tracking-container">
+        <h1>Track Your Parcel</h1>
+        <form id="tracking-form">
+            <label for="tracking-number">Enter your email:</label>
+            <input type="text" id="user email" name="user-email" required>
+            <button type="submit">Track</button>
+        </form>
+        <div id="tracking-status">
+            <!-- Status updates will be displayed here -->
+        </div>
+    </div>
+
+    <!-- Main script for handling functions and shit-->
+    <script src="track.js"></script>
+
+</body>
+</html>
