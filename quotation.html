@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTKP - Quick Quote</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="quote_sheet.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-shipping-fast"></i>
+                MTK Projects
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active">
+                        <i class="fas fa-calculator"></i>
+                        Quick Quote
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="track.html" class="nav-link">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Track My Parcel
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">
+                        <i class="fas fa-user"></i>
+                        Log In
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-question-circle"></i>
+                        Help Centre
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="info-box">
+                <h3><i class="fas fa-exclamation-circle"></i> Important Notice</h3>
+                <p>Effective immediately, drivers will not accept shipments containing any form of oil or liquid.</p>
+                
+                <h3><i class="fas fa-truck"></i> Truck Surcharges</h3>
+                <p>Additional fees may apply for oversized or large-quantity shipments.</p>
+                
+                <h3><i class="fas fa-envelope"></i> Support</h3>
+            <p>Need assistance? Contact us: support@mtkp.co.za</p>
+            </div>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="header">
+                <h1>Send a Parcel</h1>
+                <div class="quote-steps">
+                    <div class="step active" data-step="1">
+                        <span class="step-number">1</span> Address Details
+                    </div>
+                    <div class="step" data-step="2">
+                        <span class="step-number">2</span> Parcel Details
+                    </div>
+                    <div class="step" data-step="3">
+                        <span class="step-number">3</span> Get Quote
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Form Container -->
+            <div class="form-container">
+                <!-- Step 1: Address Details -->
+                <div class="form-section active" id="step-1">
+                    <h2 class="section-title">
+                        <i class="fas fa-map-marked-alt"></i>
+                        Collection & Delivery Details
+                    </h2>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Collection Type</label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="collection-type" value="residential" checked>
+                                    <span class="radio-label">Residential</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="collection-type" value="business">
+                                    <span class="radio-label">Business</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Delivery Type</label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="delivery-type" value="residential" checked>
+                                    <span class="radio-label">Residential</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="delivery-type" value="business">
+                                    <span class="radio-label">Business</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="collection-address">Collection Address</label>
+                            <input type="text" id="collection-address" class="form-control" placeholder="Enter collection address">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="delivery-address">Delivery Address</label>
+                            <input type="text" id="delivery-address" class="form-control" placeholder="Enter delivery address">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="collection-instructions">Collection Instructions (Optional)</label>
+                            <input type="text" id="collection-instructions" class="form-control" placeholder="eg. Ring bell at door">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="delivery-instructions">Delivery Instructions (Optional)</label>
+                            <input type="text" id="delivery-instructions" class="form-control" placeholder="eg. Leave at gate">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="collection-date">Earliest Requested Collection</label>
+                            <input type="date" id="collection-date" class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="delivery-date">Earliest Requested Delivery</label>
+                            <input type="date" id="delivery-date" class="form-control">
+                        </div>
+                    </div>
+                    
+                    <h3 class="section-title" style="margin-top: 30px;">
+                        <i class="fas fa-user-circle"></i>
+                        Contact Details
+                    </h3>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="sender-name">Sender Name *</label>
+                            <input type="text" id="sender-name" class="form-control" placeholder="Full name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sender-email">Sender Email *</label>
+                            <input type="email" id="sender-email" class="form-control" placeholder="email@example.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="sender-phone">Sender Phone *</label>
+                            <input type="tel" id="sender-phone" class="form-control" placeholder="+27" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="recipient-name">Recipient Name *</label>
+                            <input type="text" id="recipient-name" class="form-control" placeholder="Full name" required>
+                        </div>
+                    </div>
+                    
+                    <div class="button-group">
+                        <button type="button" class="btn btn-secondary" id="start-over">Start Over</button>
+                        <button type="button" class="btn btn-primary" id="next-to-step-2">Next</button>
+                    </div>
+                </div>
+                
+                <!-- Step 2: Parcel Details -->
+                <div class="form-section" id="step-2">
+                    <h2 class="section-title">
+                        <i class="fas fa-box-open"></i>
+                        Parcel Details
+                    </h2>
+                    
+                    <div class="notice-box">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Important Notice</h4>
+                        <p>Effective immediately, drivers will no longer accept or collect deliveries containing any form of oil or liquid, with specific reference to mechanical and/or electrical goods such as engines, engine components, or gearboxes.</p>
+                    </div>
+                    
+                    <div id="parcels-container">
+                        <!-- Parcel rows will be added here dynamically -->
+                        <div class="parcel-row" data-index="0">
+                            <div class="parcel-header">
+                                <div class="parcel-title">Parcel #1</div>
+                                <button type="button" class="remove-parcel" style="display: none;">
+                                    <i class="fas fa-times"></i> Remove
+                                </button>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="parcel-type-0">Parcel Type</label>
+                                    <select id="parcel-type-0" class="form-control">
+                                        <option value="custom">Custom Parcel</option>
+                                        <option value="envelope">Document Envelope</option>
+                                        <option value="small">Small Box</option>
+                                        <option value="medium">Medium Box</option>
+                                        <option value="large">Large Box</option>
+                                        <option value="pallet">Pallet</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="parcel-category-0">Parcel Category</label>
+                                    <select id="parcel-category-0" class="form-control">
+                                        <option value="standard">Standard</option>
+                                        <option value="fragile">Fragile</option>
+                                        <option value="perishable">Perishable</option>
+                                        <option value="hazardous">Non-Hazardous</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="length-0">Length (cm) *</label>
+                                    <input type="number" id="length-0" class="form-control" min="1" max="200" value="30" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="width-0">Width (cm) *</label>
+                                    <input type="number" id="width-0" class="form-control" min="1" max="200" value="20" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="height-0">Height (cm) *</label>
+                                    <input type="number" id="height-0" class="form-control" min="1" max="200" value="15" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="weight-0">Weight (kg) *</label>
+                                    <input type="number" id="weight-0" class="form-control" min="0.1" max="100" step="0.1" value="2.5" required>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button type="button" class="add-parcel-btn" id="add-parcel">
+                        <i class="fas fa-plus"></i> Add Another Parcel
+                    </button>
+                    
+                    <div class="button-group" style="margin-top: 30px;">
+                        <button type="button" class="btn btn-secondary" id="back-to-step-1">Back</button>
+                        <button type="button" class="btn btn-primary" id="next-to-step-3">Next</button>
+                    </div>
+                </div>
+                
+                <!-- Step 3: Get Quote -->
+                <div class="form-section" id="step-3">
+                    <h2 class="section-title">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                        Your Quote Summary
+                    </h2>
+                    
+                    <div class="notice-box">
+                        <h4><i class="fas fa-info-circle"></i> Important Information</h4>
+                        <p>Ensure all delivery details (dimensions, weight, and addresses) are accurate to avoid additional charges. Incorrect addresses may result in extra costs due to out-of-route deliveries.</p>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="customer-ref">Customer Tracking Reference (Optional)</label>
+                            <input type="text" id="customer-ref" class="form-control" placeholder="Enter your reference number">
+                        </div>
+                    </div>
+                    
+                    <div class="quote-summary">
+                        <h3>Quote Summary <span id="quote-id">#CP-2025-001</span></h3>
+                        
+                        <div class="quote-details">
+                            <div id="quote-items">
+                                <!-- Quote items will be added here dynamically -->
+                            </div>
+                            
+                            <div class="quote-row">
+                                <div>Subtotal</div>
+                                <div id="subtotal">R 0.00</div>
+                            </div>
+                            
+                            <div class="quote-row">
+                                <div>Fuel Surcharge</div>
+                                <div id="fuel-surcharge">R 0.00</div>
+                            </div>
+                            
+                            <div class="quote-row">
+                                <div>VAT (15%)</div>
+                                <div id="vat">R 0.00</div>
+                            </div>
+                            
+                            <div class="quote-row quote-total">
+                                <div>Total</div>
+                                <div id="total">R 0.00</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="button-group">
+                        <button type="button" class="btn btn-secondary" id="back-to-step-2">Back</button>
+                        <button type="button" class="btn btn-success" id="confirm-quote">Confirm & Book Delivery</button>
+                    </div>
+                </div>
+            </div>
+            
+            <footer class="page-footer">
+                <p>© 2025 MTK Projects. All rights reserved. | <a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+                <p class="footer-disclaimer">Prices are subject to change based on final verification of dimensions, weight, and destination.</p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="scriptQ.js"></script>
+</body>
+</html>
